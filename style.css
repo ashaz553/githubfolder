@@ -1,0 +1,9 @@
+body {
+    background-color: rgb(64, 210, 210);
+}
+
+p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    color: blue;
+}
